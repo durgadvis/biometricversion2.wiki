@@ -1,4 +1,4 @@
-Welcome to the biometricversion2 wiki!  
+Welcome to the biometricversion wiki!  
 We are here to  **"Redefine your shopping experience."**  
 
 We are truly _ caschless, cardless / platicless_ , with our solution you just go to shop and use your Biometric to shop. _**Isn't it Coool!!!!!**_   
